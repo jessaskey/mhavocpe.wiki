@@ -6,4 +6,4 @@ This will be the documentation Wiki for the project. In general however, this is
 * Issue Lists 
 * Project Planning on upcoming tasks 
 
-More to come...
+*** NOTE ON ROMs **** These ROM's are not yet a functional game, they are for preview and/or testing only!!
