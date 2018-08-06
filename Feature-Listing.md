@@ -10,6 +10,7 @@ While many of the new features and improvements are listed in the issues section
 7. Fixed Tact Scan long range scanner
 8. Speech Added
 9. Support for user editable mazes
+
 ...more to come
 
 
@@ -21,4 +22,5 @@ While many of the new features and improvements are listed in the issues section
 5. Ability to default Warp numbers back to normal ones.
 6. Expanded Attract mode (backstory, credits)
 7. New Sounds and Music
+
 ...more to come
