@@ -6,4 +6,4 @@ Since there is a pretty good list of folks helping with this project, I wanted t
 * David Jury - Game play testing and guide, vice testing.
 * Luke Dyson/Mark Spaeth - Hardware modding advisors and support with new repro PCB.
 * Jon Koolpe - Physical hardware tester and master of support at CAX.
-* Ken Cheney- CAX Support and legality discussions.
+* Ken Chaney- CAX Support and legality discussions.
