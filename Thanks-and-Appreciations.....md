@@ -7,3 +7,4 @@ Since there is a pretty good list of folks helping with this project, I wanted t
 * Luke Dyson/Mark Spaeth - Hardware modding advisors and support with new repro PCB.
 * Jon Koolpe - Physical hardware tester and master of support at CAX.
 * Ken Chaney- CAX Support and legality discussions.
+* Scott Evans - Atari historical support and insights.
