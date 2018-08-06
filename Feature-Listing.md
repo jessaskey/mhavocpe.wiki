@@ -10,17 +10,20 @@ While many of the new features and improvements are listed in the issues section
 7. Fixed Tact Scan long range scanner
 8. Speech Added
 9. Support for user editable mazes
+10. Star Castle Level 
+11. Easter Eggs!
 
 ...more to come
 
 
 **Not Complete**
-1. Homeworld with 3 reactors
+1. Final Enemy with 3 reactors + Homeworld
 2. Level Editor for level Contest
 3. 8 new levels
 4. Software controlled DIP settings (via self test)
 5. Ability to default Warp numbers back to normal ones.
 6. Expanded Attract mode (backstory, credits)
 7. New Sounds and Music
+8. More easter eggs
 
 ...more to come
